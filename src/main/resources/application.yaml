@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: FileVault
+  datasource:
+    url: jdbc:postgresql://localhost:3241/filevault_db
+    username: mirsaleh
+    password: secret
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+file:
+  upload-dir: ./uploads
